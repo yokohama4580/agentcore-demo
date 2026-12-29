@@ -13,7 +13,7 @@
     "destroy": "cdk destroy AgentCoreSupportDemo --force"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.267.0",
+    "aws-cdk-lib": "^2.280.0",
     "cdk-nag": "^2.37.55",
     "constructs": "^10.4.2"
   },
